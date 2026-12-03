@@ -13,7 +13,7 @@ A shared leave calendar that runs on your team's phones. It's hosted free on you
 - **About tab:** a built-in how-to guide for the team, plus app credits (Jaydeep Saha, Senior, Photo Editorial).
 - **People:** everyone is listed by full name and has their own colour. Calendar bubbles show initials, e.g. **DD** for Diptanil Das.
 - **Downtime & on-call:** mark a whole-team block leave (e.g. Winter Downtime) and choose who is reachable on mobile each day.
-- **Easy to read:** large text by default, with an **Extra large** option per phone (Settings → Text size).
+- **Easy to read:** text size **Normal** or **Large** per phone (Settings → Text size).
 - **Look:** calm Sage theme with soft gradients and gentle tap animations. Animations switch off automatically if a phone has *Reduce motion* turned on.
 - **Privacy:** the leave data is **encrypted** with the team passcode before it's stored on GitHub.
 
@@ -120,7 +120,7 @@ They can view everything but can't edit.
 ## What's new in 1.3
 
 - **Faster:** opens, switches views and saves about twice as fast. Heavy blur effects were removed and the passcode is remembered securely, so it doesn't have to be worked out again on every open.
-- **Bigger text**, plus an **Extra large** setting.
+- **Bigger text**, with a **Normal / Large** setting.
 - **Own colour per person** (change it in Settings → People → Edit). A small dot on a bubble shows a leave type other than Leave.
 - **Full names required.** Names without a surname show an **Add full names** reminder for admins.
 - **Today card** and a **Coming up** list on the calendar.
@@ -147,7 +147,7 @@ The same steps are in the app under **About → How to use**.
 | Edit or delete leave (admins) | Tap the day, tap **Edit** next to the person, then **Save** or **Delete**. |
 | Change view | Tap **Week / Month / Year**, or swipe left/right to move between periods. |
 | Set who is on call (admins) | Tap a downtime day → **Set**, or **Settings → Downtime & on-call → On-call** for every day at once. |
-| Filter | Use **All people ▾** and tap the type chips to show or hide types. |
+| Filter | Use **All people ▾** to see one person only. |
 | Reports | Go to the **Reports** tab and pick a range. Tap **Export summary** or **Export entries** for files that open in Excel. |
 | Get the latest changes | Reopen the app or tap **⟳** at the top. |
 
@@ -170,4 +170,4 @@ The same steps are in the app under **About → How to use**.
 
 ---
 
-*RelaX v1.3.1 · Designed & built by Jaydeep Saha, Senior, Photo Editorial.*
+*RelaX v1.3.3 · Designed & built by Jaydeep Saha, Senior, Photo Editorial.*

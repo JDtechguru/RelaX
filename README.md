@@ -11,7 +11,10 @@ A shared leave calendar that runs on your team's phones. It's hosted free on you
 - **Reports:** set any date range to see a summary and the busiest days, then export to Excel.
 - **Access:** viewers need the **team passcode**. Admins also need the **edit key**.
 - **About tab:** a built-in how-to guide for the team, plus app credits (Jaydeep Saha, Senior, Photo Editorial).
-- **Look:** calm Sage theme with soft gradients, frosted-glass panels and gentle tap animations. Animations switch off automatically if a phone has *Reduce motion* turned on.
+- **People:** everyone is listed by full name and has their own colour. Calendar bubbles show initials, e.g. **DD** for Diptanil Das.
+- **Downtime & on-call:** mark a whole-team block leave (e.g. Winter Downtime) and choose who is reachable on mobile each day.
+- **Easy to read:** large text by default, with an **Extra large** option per phone (Settings → Text size).
+- **Look:** calm Sage theme with soft gradients and gentle tap animations. Animations switch off automatically if a phone has *Reduce motion* turned on.
 - **Privacy:** the leave data is **encrypted** with the team passcode before it's stored on GitHub.
 
 ---
@@ -70,7 +73,7 @@ This key lets the app save changes to **this one repository only**.
 1. Open your link on your phone.
 2. The app shows **Set up your tracker**. Fill it in:
    - **Team name**
-   - **Team members**, one per line
+   - **Team members**: full names (first and last), one per line
    - A **team passcode** of 8 or more characters. Make it memorable but not guessable.
    - Your **edit key** from step 4
 3. Tap **Create tracker**.
@@ -114,6 +117,25 @@ They can view everything but can't edit.
 
 ---
 
+## What's new in 1.3
+
+- **Faster:** opens, switches views and saves about twice as fast. Heavy blur effects were removed and the passcode is remembered securely, so it doesn't have to be worked out again on every open.
+- **Bigger text**, plus an **Extra large** setting.
+- **Own colour per person** (change it in Settings → People → Edit). A small dot on a bubble shows a leave type other than Leave.
+- **Full names required.** Names without a surname show an **Add full names** reminder for admins.
+- **Today card** and a **Coming up** list on the calendar.
+- **Import leaves:** paste many lines at once (Settings → Import leaves).
+- **Downtime & on-call** in Settings.
+- **December backfill:** admins see a **December leaves ready** card the first time. Tap **Review → Add them** once.
+
+### Updating from 1.2
+
+1. In the repository, tap **Add file → Upload files**.
+2. Drag in all 7 files from this zip and tap **Commit changes**. They replace the old ones. Your data file isn't touched.
+3. Wait about a minute, then open RelaX on your phone, close it and open it again.
+
+---
+
 ## Using it day to day
 
 The same steps are in the app under **About → How to use**.
@@ -124,6 +146,7 @@ The same steps are in the app under **About → How to use**.
 | See who's off on a day | Tap the day. |
 | Edit or delete leave (admins) | Tap the day, tap **Edit** next to the person, then **Save** or **Delete**. |
 | Change view | Tap **Week / Month / Year**, or swipe left/right to move between periods. |
+| Set who is on call (admins) | Tap a downtime day → **Set**, or **Settings → Downtime & on-call → On-call** for every day at once. |
 | Filter | Use **All people ▾** and tap the type chips to show or hide types. |
 | Reports | Go to the **Reports** tab and pick a range. Tap **Export summary** or **Export entries** for files that open in Excel. |
 | Get the latest changes | Reopen the app or tap **⟳** at the top. |
@@ -143,8 +166,8 @@ The same steps are in the app under **About → How to use**.
 - **Edit key expired:** the app tells you. Create a new key (step 4) and add it again in Settings.
 - **Changing the team passcode:** go to **Settings → General → Change team passcode**. Everyone is asked for the new one the next time they open the app.
 - **Updating the app later:** upload the new `index.html` to the repository and replace the old one. Your data isn't touched.
-- **Company data:** this holds colleagues' names and leave dates outside WBD systems. Make sure your team and manager are comfortable with that. You can use first names or initials only.
+- **Company data:** this holds colleagues' names and leave dates outside WBD systems. Make sure your team and manager are comfortable with that. RelaX needs full names so everyone is easy to identify.
 
 ---
 
-*RelaX v1.2.0 · Designed & built by Jaydeep Saha, Senior, Photo Editorial.*
+*RelaX v1.3.1 · Designed & built by Jaydeep Saha, Senior, Photo Editorial.*
